@@ -14,5 +14,5 @@ git commit -am "privacy: sync content"
 git push
 ```
 
-Ветки GitHub Pages: branch `main`, folder `/ (root)` — включается в
-Settings → Pages достаточно один раз.
+GitHub Pages: branch `main`, folder `/ (root)`. Включено 26.11.2026 через API;
+каждый push в `main` пересобирает страницу автоматически (~1 минута).
